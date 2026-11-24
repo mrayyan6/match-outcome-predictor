@@ -479,6 +479,16 @@ Premier League,2026,2026-11-08,Crystal Palace,Liverpool,1,3,A,rf,live,0.1509,0.3
 Premier League,2026,2026-11-08,Ipswich,Bournemouth,1,2,A,rf,live,0.1967,0.3657,0.4377
 Premier League,2026,2026-11-08,Man United,Aston Villa,4,4,D,rf,live,0.2650,0.3334,0.4015
 Premier League,2026,2026-11-08,Sunderland,Chelsea,1,0,H,rf,live,0.2040,0.3283,0.4677
+Premier League,2026,2026-11-21,Aston Villa,Sunderland,0,0,D,rf,live,0.4268,0.3602,0.2130
+Premier League,2026,2026-11-21,Bournemouth,Nott'm Forest,2,0,H,rf,live,0.4068,0.3397,0.2534
+Premier League,2026,2026-11-21,Chelsea,Leeds,1,4,A,rf,live,0.3937,0.3548,0.2515
+Premier League,2026,2026-11-21,Coventry,Crystal Palace,3,2,H,rf,live,0.2812,0.4008,0.3180
+Premier League,2026,2026-11-21,Man City,Fulham,1,1,D,rf,live,0.4562,0.3628,0.1811
+Premier League,2026,2026-11-21,Newcastle,Arsenal,2,2,D,rf,live,0.1106,0.3050,0.5844
+Premier League,2026,2026-11-21,Tottenham,Ipswich,2,0,H,rf,live,0.4915,0.2799,0.2287
+Premier League,2026,2026-11-22,Hull,Brighton,2,0,H,rf,live,0.1117,0.3361,0.5523
+Premier League,2026,2026-11-22,Liverpool,Man United,4,0,H,rf,live,0.3913,0.3458,0.2629
+Premier League,2026,2026-11-23,Brentford,Everton,4,0,H,rf,live,0.3677,0.3160,0.3163
 Premier League,2025,2025-08-15,Liverpool,Bournemouth,4,2,H,xgb,test,0.5481,0.2527,0.1992
 Premier League,2025,2025-08-16,Aston Villa,Newcastle,0,0,D,xgb,test,0.2786,0.4010,0.3204
 Premier League,2025,2025-08-16,Brighton,Fulham,1,1,D,xgb,test,0.3976,0.2274,0.3750
@@ -959,6 +969,16 @@ Premier League,2026,2026-11-08,Crystal Palace,Liverpool,1,3,A,xgb,live,0.1123,0.
 Premier League,2026,2026-11-08,Ipswich,Bournemouth,1,2,A,xgb,live,0.2265,0.3016,0.4719
 Premier League,2026,2026-11-08,Man United,Aston Villa,4,4,D,xgb,live,0.3110,0.2725,0.4165
 Premier League,2026,2026-11-08,Sunderland,Chelsea,1,0,H,xgb,live,0.2036,0.3527,0.4437
+Premier League,2026,2026-11-21,Aston Villa,Sunderland,0,0,D,xgb,live,0.3733,0.3926,0.2341
+Premier League,2026,2026-11-21,Bournemouth,Nott'm Forest,2,0,H,xgb,live,0.3195,0.3554,0.3251
+Premier League,2026,2026-11-21,Chelsea,Leeds,1,4,A,xgb,live,0.3556,0.4240,0.2204
+Premier League,2026,2026-11-21,Coventry,Crystal Palace,3,2,H,xgb,live,0.2287,0.4893,0.2821
+Premier League,2026,2026-11-21,Man City,Fulham,1,1,D,xgb,live,0.5122,0.3820,0.1057
+Premier League,2026,2026-11-21,Newcastle,Arsenal,2,2,D,xgb,live,0.1110,0.3680,0.5210
+Premier League,2026,2026-11-21,Tottenham,Ipswich,2,0,H,xgb,live,0.4886,0.3003,0.2111
+Premier League,2026,2026-11-22,Hull,Brighton,2,0,H,xgb,live,0.0976,0.3557,0.5466
+Premier League,2026,2026-11-22,Liverpool,Man United,4,0,H,xgb,live,0.4123,0.2710,0.3167
+Premier League,2026,2026-11-23,Brentford,Everton,4,0,H,xgb,live,0.3620,0.3393,0.2986
 La Liga,2025,2025-08-15,Girona,Vallecano,1,3,A,rf,test,0.2792,0.3640,0.3568
 La Liga,2025,2025-08-15,Villarreal,Oviedo,2,0,H,rf,test,0.5857,0.2767,0.1376
 La Liga,2025,2025-08-16,Alaves,Levante,2,1,H,rf,test,0.3576,0.3783,0.2642
@@ -1458,6 +1478,16 @@ La Liga,2026,2026-11-08,Celta,Levante,0,0,D,rf,live,0.3507,0.3606,0.2887
 La Liga,2026,2026-11-08,Elche,Betis,0,2,A,rf,live,0.1900,0.3280,0.4820
 La Liga,2026,2026-11-08,Sociedad,Vallecano,1,0,H,rf,live,0.3762,0.3286,0.2952
 La Liga,2026,2026-11-08,Villarreal,Getafe,2,0,H,rf,live,0.4161,0.3380,0.2460
+La Liga,2026,2026-11-20,Ath Bilbao,Espanol,0,1,A,rf,live,0.3946,0.3826,0.2228
+La Liga,2026,2026-11-21,Alaves,La Coruna,3,1,H,rf,live,0.2700,0.4200,0.3100
+La Liga,2026,2026-11-21,Real Madrid,Celta,2,1,H,rf,live,0.7582,0.1494,0.0924
+La Liga,2026,2026-11-21,Sevilla,Betis,1,1,D,rf,live,0.1292,0.3253,0.5455
+La Liga,2026,2026-11-21,Vallecano,Valencia,0,1,A,rf,live,0.3686,0.3922,0.2391
+La Liga,2026,2026-11-22,Barcelona,Villarreal,3,2,H,rf,live,0.6765,0.1954,0.1281
+La Liga,2026,2026-11-22,Getafe,Ath Madrid,0,3,A,rf,live,0.1435,0.3346,0.5218
+La Liga,2026,2026-11-22,Osasuna,Malaga,1,0,H,rf,live,0.3342,0.4137,0.2520
+La Liga,2026,2026-11-22,Santander,Sociedad,3,2,H,rf,live,0.1574,0.3212,0.5214
+La Liga,2026,2026-11-23,Levante,Elche,1,1,D,rf,live,0.3289,0.3855,0.2856
 La Liga,2025,2025-08-15,Girona,Vallecano,1,3,A,xgb,test,0.2660,0.3018,0.4322
 La Liga,2025,2025-08-15,Villarreal,Oviedo,2,0,H,xgb,test,0.5906,0.3056,0.1038
 La Liga,2025,2025-08-16,Alaves,Levante,2,1,H,xgb,test,0.2852,0.3920,0.3229
@@ -1957,3 +1987,13 @@ La Liga,2026,2026-11-08,Celta,Levante,0,0,D,xgb,live,0.3367,0.4095,0.2538
 La Liga,2026,2026-11-08,Elche,Betis,0,2,A,xgb,live,0.1256,0.4834,0.3910
 La Liga,2026,2026-11-08,Sociedad,Vallecano,1,0,H,xgb,live,0.2895,0.4176,0.2928
 La Liga,2026,2026-11-08,Villarreal,Getafe,2,0,H,xgb,live,0.4059,0.3799,0.2142
+La Liga,2026,2026-11-20,Ath Bilbao,Espanol,0,1,A,xgb,live,0.4391,0.3573,0.2036
+La Liga,2026,2026-11-21,Alaves,La Coruna,3,1,H,xgb,live,0.2890,0.4113,0.2997
+La Liga,2026,2026-11-21,Real Madrid,Celta,2,1,H,xgb,live,0.8440,0.1012,0.0548
+La Liga,2026,2026-11-21,Sevilla,Betis,1,1,D,xgb,live,0.0824,0.3043,0.6133
+La Liga,2026,2026-11-21,Vallecano,Valencia,0,1,A,xgb,live,0.3625,0.4066,0.2309
+La Liga,2026,2026-11-22,Barcelona,Villarreal,3,2,H,xgb,live,0.7760,0.1158,0.1082
+La Liga,2026,2026-11-22,Getafe,Ath Madrid,0,3,A,xgb,live,0.1654,0.3385,0.4961
+La Liga,2026,2026-11-22,Osasuna,Malaga,1,0,H,xgb,live,0.3809,0.4188,0.2003
+La Liga,2026,2026-11-22,Santander,Sociedad,3,2,H,xgb,live,0.1374,0.3129,0.5497
+La Liga,2026,2026-11-23,Levante,Elche,1,1,D,xgb,live,0.3652,0.4170,0.2178
