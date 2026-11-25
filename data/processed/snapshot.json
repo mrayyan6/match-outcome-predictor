@@ -550,7 +550,7 @@
     "poss": 43.2667,
     "form": 2.0,
     "elo": 1400.0,
-    "home_adv": -0.1034,
+    "home_adv": -0.1177,
     "last": [
      {
       "date": "2026-10-17",
@@ -985,7 +985,7 @@
   "h2h": {
    "Arsenal|Aston Villa": 0.4,
    "Arsenal|Bournemouth": 0.375,
-   "Arsenal|Brentford": 0.5556,
+   "Arsenal|Brentford": 0.5,
    "Arsenal|Brighton": 0.5,
    "Arsenal|Chelsea": 0.5556,
    "Arsenal|Coventry": 0.5,
@@ -1040,7 +1040,7 @@
    "Bournemouth|Nott'm Forest": 0.5,
    "Bournemouth|Sunderland": 0.3333,
    "Bournemouth|Tottenham": 0.5,
-   "Brentford|Arsenal": 0.1111,
+   "Brentford|Arsenal": 0.125,
    "Brentford|Aston Villa": 0.3,
    "Brentford|Bournemouth": 0.5556,
    "Brentford|Brighton": 0.2,
@@ -1075,7 +1075,7 @@
    "Brighton|Man City": 0.4444,
    "Brighton|Man United": 0.375,
    "Brighton|Newcastle": 0.375,
-   "Brighton|Nott'm Forest": 0.5556,
+   "Brighton|Nott'm Forest": 0.5,
    "Brighton|Sunderland": 0.5,
    "Brighton|Tottenham": 0.4444,
    "Chelsea|Arsenal": 0.1111,
@@ -1093,7 +1093,7 @@
    "Chelsea|Liverpool": 0.375,
    "Chelsea|Man City": 0.125,
    "Chelsea|Man United": 0.4,
-   "Chelsea|Newcastle": 0.3333,
+   "Chelsea|Newcastle": 0.375,
    "Chelsea|Nott'm Forest": 0.5,
    "Chelsea|Sunderland": 0.1667,
    "Chelsea|Tottenham": 0.6667,
@@ -1243,7 +1243,7 @@
    "Liverpool|Hull": 0.3333,
    "Liverpool|Ipswich": 0.6667,
    "Liverpool|Leeds": 0.2,
-   "Liverpool|Man City": 0.3,
+   "Liverpool|Man City": 0.3333,
    "Liverpool|Man United": 0.3,
    "Liverpool|Newcastle": 0.5556,
    "Liverpool|Nott'm Forest": 0.3333,
@@ -1262,7 +1262,7 @@
    "Man City|Hull": 0.3333,
    "Man City|Ipswich": 0.6667,
    "Man City|Leeds": 0.6,
-   "Man City|Liverpool": 0.4,
+   "Man City|Liverpool": 0.4444,
    "Man City|Man United": 0.4444,
    "Man City|Newcastle": 0.5,
    "Man City|Nott'm Forest": 0.4444,
@@ -1292,7 +1292,7 @@
    "Newcastle|Bournemouth": 0.1111,
    "Newcastle|Brentford": 0.375,
    "Newcastle|Brighton": 0.25,
-   "Newcastle|Chelsea": 0.4444,
+   "Newcastle|Chelsea": 0.375,
    "Newcastle|Coventry": 0.25,
    "Newcastle|Crystal Palace": 0.4444,
    "Newcastle|Everton": 0.2,
@@ -1310,7 +1310,7 @@
    "Nott'm Forest|Aston Villa": 0.3333,
    "Nott'm Forest|Bournemouth": 0.1,
    "Nott'm Forest|Brentford": 0.4444,
-   "Nott'm Forest|Brighton": 0.2222,
+   "Nott'm Forest|Brighton": 0.25,
    "Nott'm Forest|Chelsea": 0.25,
    "Nott'm Forest|Coventry": 0.25,
    "Nott'm Forest|Crystal Palace": 0.2222,
@@ -1418,10 +1418,6 @@
     }
    ],
    "Arsenal|Brentford": [
-    {
-     "date": "2023-11-25",
-     "winner": "Arsenal"
-    },
     {
      "date": "2024-03-09",
      "winner": "Arsenal"
@@ -3055,10 +3051,6 @@
    ],
    "Brighton|Nott'm Forest": [
     {
-     "date": "2023-11-25",
-     "winner": "Brighton"
-    },
-    {
      "date": "2024-03-10",
      "winner": "Brighton"
     },
@@ -3306,10 +3298,6 @@
     }
    ],
    "Chelsea|Newcastle": [
-    {
-     "date": "2023-11-25",
-     "winner": "Newcastle"
-    },
     {
      "date": "2024-03-11",
      "winner": "Chelsea"
@@ -4322,10 +4310,6 @@
     }
    ],
    "Liverpool|Man City": [
-    {
-     "date": "2023-11-25",
-     "winner": null
-    },
     {
      "date": "2024-03-10",
      "winner": null
@@ -5840,7 +5824,7 @@
    "Barcelona|Sevilla": 0.6667,
    "Barcelona|Sociedad": 0.5,
    "Barcelona|Valencia": 0.6,
-   "Barcelona|Vallecano": 0.6,
+   "Barcelona|Vallecano": 0.6667,
    "Barcelona|Villarreal": 0.5556,
    "Betis|Alaves": 0.25,
    "Betis|Ath Bilbao": 0.25,
@@ -5877,7 +5861,7 @@
    "Celta|Santander": 0.5,
    "Celta|Sevilla": 0.625,
    "Celta|Sociedad": 0.3333,
-   "Celta|Valencia": 0.4,
+   "Celta|Valencia": 0.4444,
    "Celta|Vallecano": 0.2,
    "Celta|Villarreal": 0.3333,
    "Elche|Alaves": 0.2,
@@ -6094,7 +6078,7 @@
    "Valencia|Ath Madrid": 0.125,
    "Valencia|Barcelona": 0.2,
    "Valencia|Betis": 0.2222,
-   "Valencia|Celta": 0.2,
+   "Valencia|Celta": 0.2222,
    "Valencia|Elche": 0.3333,
    "Valencia|Espanol": 0.2857,
    "Valencia|Getafe": 0.5556,
@@ -6111,7 +6095,7 @@
    "Vallecano|Alaves": 0.5556,
    "Vallecano|Ath Bilbao": 0.1111,
    "Vallecano|Ath Madrid": 0.25,
-   "Vallecano|Barcelona": 0.1,
+   "Vallecano|Barcelona": 0.1111,
    "Vallecano|Betis": 0.25,
    "Vallecano|Celta": 0.4,
    "Vallecano|Elche": 0.3333,
@@ -7490,10 +7474,6 @@
    ],
    "Barcelona|Vallecano": [
     {
-     "date": "2023-11-25",
-     "winner": null
-    },
-    {
      "date": "2024-05-19",
      "winner": "Barcelona"
     },
@@ -8029,10 +8009,6 @@
     }
    ],
    "Celta|Valencia": [
-    {
-     "date": "2023-11-25",
-     "winner": null
-    },
     {
      "date": "2024-05-26",
      "winner": null
