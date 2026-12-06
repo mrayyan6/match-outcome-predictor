@@ -1015,7 +1015,7 @@
    "Aston Villa|Ipswich": 0.1667,
    "Aston Villa|Leeds": 0.4,
    "Aston Villa|Liverpool": 0.25,
-   "Aston Villa|Man City": 0.6,
+   "Aston Villa|Man City": 0.5556,
    "Aston Villa|Man United": 0.2,
    "Aston Villa|Newcastle": 0.4444,
    "Aston Villa|Nott'm Forest": 0.4444,
@@ -1027,7 +1027,7 @@
    "Bournemouth|Brighton": 0.3333,
    "Bournemouth|Chelsea": 0.1111,
    "Bournemouth|Coventry": 0.3333,
-   "Bournemouth|Crystal Palace": 0.4444,
+   "Bournemouth|Crystal Palace": 0.375,
    "Bournemouth|Everton": 0.5556,
    "Bournemouth|Fulham": 0.6,
    "Bournemouth|Hull": 0.3333,
@@ -1043,7 +1043,7 @@
    "Brentford|Arsenal": 0.1111,
    "Brentford|Aston Villa": 0.3,
    "Brentford|Bournemouth": 0.5556,
-   "Brentford|Brighton": 0.2,
+   "Brentford|Brighton": 0.2222,
    "Brentford|Chelsea": 0.2222,
    "Brentford|Coventry": 0.3333,
    "Brentford|Crystal Palace": 0.375,
@@ -1062,7 +1062,7 @@
    "Brighton|Arsenal": 0.2,
    "Brighton|Aston Villa": 0.3333,
    "Brighton|Bournemouth": 0.3333,
-   "Brighton|Brentford": 0.5,
+   "Brighton|Brentford": 0.4444,
    "Brighton|Chelsea": 0.4444,
    "Brighton|Coventry": 0.5,
    "Brighton|Crystal Palace": 0.3,
@@ -1092,7 +1092,7 @@
    "Chelsea|Leeds": 0.1667,
    "Chelsea|Liverpool": 0.375,
    "Chelsea|Man City": 0.125,
-   "Chelsea|Man United": 0.4,
+   "Chelsea|Man United": 0.4444,
    "Chelsea|Newcastle": 0.375,
    "Chelsea|Nott'm Forest": 0.4444,
    "Chelsea|Sunderland": 0.1667,
@@ -1118,7 +1118,7 @@
    "Coventry|Tottenham": 0.25,
    "Crystal Palace|Arsenal": 0.125,
    "Crystal Palace|Aston Villa": 0.5,
-   "Crystal Palace|Bournemouth": 0.1111,
+   "Crystal Palace|Bournemouth": 0.125,
    "Crystal Palace|Brentford": 0.375,
    "Crystal Palace|Brighton": 0.4,
    "Crystal Palace|Chelsea": 0.1,
@@ -1170,7 +1170,7 @@
    "Fulham|Man City": 0.1111,
    "Fulham|Man United": 0.2222,
    "Fulham|Newcastle": 0.4,
-   "Fulham|Nott'm Forest": 0.5556,
+   "Fulham|Nott'm Forest": 0.5,
    "Fulham|Sunderland": 0.5,
    "Fulham|Tottenham": 0.5556,
    "Hull|Arsenal": 0.25,
@@ -1250,7 +1250,7 @@
    "Liverpool|Sunderland": 0.5,
    "Liverpool|Tottenham": 0.625,
    "Man City|Arsenal": 0.2222,
-   "Man City|Aston Villa": 0.3,
+   "Man City|Aston Villa": 0.3333,
    "Man City|Bournemouth": 0.5556,
    "Man City|Brentford": 0.6667,
    "Man City|Brighton": 0.2222,
@@ -1273,7 +1273,7 @@
    "Man United|Bournemouth": 0.1,
    "Man United|Brentford": 0.3333,
    "Man United|Brighton": 0.5,
-   "Man United|Chelsea": 0.4,
+   "Man United|Chelsea": 0.3333,
    "Man United|Coventry": 0.3333,
    "Man United|Crystal Palace": 0.375,
    "Man United|Everton": 0.4444,
@@ -1315,7 +1315,7 @@
    "Nott'm Forest|Coventry": 0.25,
    "Nott'm Forest|Crystal Palace": 0.2222,
    "Nott'm Forest|Everton": 0.25,
-   "Nott'm Forest|Fulham": 0.2222,
+   "Nott'm Forest|Fulham": 0.25,
    "Nott'm Forest|Hull": 0.25,
    "Nott'm Forest|Ipswich": 0.5,
    "Nott'm Forest|Leeds": 0.3333,
@@ -1999,10 +1999,6 @@
    ],
    "Aston Villa|Man City": [
     {
-     "date": "2023-12-06",
-     "winner": "Aston Villa"
-    },
-    {
      "date": "2024-04-03",
      "winner": "Man City"
     },
@@ -2228,10 +2224,6 @@
     }
    ],
    "Bournemouth|Crystal Palace": [
-    {
-     "date": "2023-12-06",
-     "winner": "Bournemouth"
-    },
     {
      "date": "2024-04-02",
      "winner": "Bournemouth"
@@ -2512,10 +2504,6 @@
     }
    ],
    "Brentford|Brighton": [
-    {
-     "date": "2023-12-06",
-     "winner": "Brighton"
-    },
     {
      "date": "2024-04-03",
      "winner": null
@@ -3292,10 +3280,6 @@
     }
    ],
    "Chelsea|Man United": [
-    {
-     "date": "2023-12-06",
-     "winner": "Man United"
-    },
     {
      "date": "2024-04-04",
      "winner": "Chelsea"
@@ -4092,10 +4076,6 @@
     }
    ],
    "Fulham|Nott'm Forest": [
-    {
-     "date": "2023-12-06",
-     "winner": "Fulham"
-    },
     {
      "date": "2024-04-02",
      "winner": "Nott'm Forest"
