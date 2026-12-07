@@ -1150,7 +1150,7 @@
    "Everton|Liverpool": 0.2222,
    "Everton|Man City": 0.1111,
    "Everton|Man United": 0.2222,
-   "Everton|Newcastle": 0.5,
+   "Everton|Newcastle": 0.4444,
    "Everton|Nott'm Forest": 0.625,
    "Everton|Sunderland": 0.2,
    "Everton|Tottenham": 0.2,
@@ -1295,7 +1295,7 @@
    "Newcastle|Chelsea": 0.375,
    "Newcastle|Coventry": 0.25,
    "Newcastle|Crystal Palace": 0.4444,
-   "Newcastle|Everton": 0.2,
+   "Newcastle|Everton": 0.2222,
    "Newcastle|Fulham": 0.4,
    "Newcastle|Hull": 0.5,
    "Newcastle|Ipswich": 0.6,
@@ -3846,10 +3846,6 @@
     }
    ],
    "Everton|Newcastle": [
-    {
-     "date": "2023-12-07",
-     "winner": "Everton"
-    },
     {
      "date": "2024-04-02",
      "winner": null
