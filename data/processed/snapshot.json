@@ -5,21 +5,14 @@
     "display": "Arsenal",
     "n": 5.0,
     "gf": 1.4,
-    "ga": 1.0,
-    "sotf": 5.6,
-    "sota": 2.8,
+    "ga": 1.2,
+    "sotf": 5.8,
+    "sota": 3.6,
     "poss": 43.2667,
-    "form": 9.0,
-    "elo": 1812.4,
-    "home_adv": 0.3103,
+    "form": 7.0,
+    "elo": 1806.1,
+    "home_adv": 0.3239,
     "last": [
-     {
-      "date": "2026-11-01",
-      "opp": "Liverpool",
-      "venue": "A",
-      "gf": 1,
-      "ga": 0
-     },
      {
       "date": "2026-11-07",
       "opp": "Hull",
@@ -44,6 +37,13 @@
      {
       "date": "2026-12-02",
       "opp": "Brentford",
+      "venue": "A",
+      "gf": 1,
+      "ga": 1
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Tottenham",
       "venue": "A",
       "gf": 1,
       "ga": 1
@@ -53,22 +53,15 @@
    "Aston Villa": {
     "display": "Aston Villa",
     "n": 5.0,
-    "gf": 1.8,
-    "ga": 1.6,
-    "sotf": 5.6,
-    "sota": 4.6,
+    "gf": 2.2,
+    "ga": 2.0,
+    "sotf": 6.4,
+    "sota": 4.4,
     "poss": 43.2667,
     "form": 7.0,
-    "elo": 1620.8,
-    "home_adv": 0.1034,
+    "elo": 1614.5,
+    "home_adv": 0.1383,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Fulham",
-      "venue": "H",
-      "gf": 1,
-      "ga": 1
-     },
      {
       "date": "2026-11-08",
       "opp": "Man United",
@@ -96,28 +89,28 @@
       "venue": "H",
       "gf": 2,
       "ga": 1
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Crystal Palace",
+      "venue": "H",
+      "gf": 3,
+      "ga": 3
      }
     ]
    },
    "Bournemouth": {
     "display": "Bournemouth",
     "n": 5.0,
-    "gf": 1.6,
-    "ga": 0.4,
-    "sotf": 5.2,
-    "sota": 2.0,
+    "gf": 1.2,
+    "ga": 0.8,
+    "sotf": 5.8,
+    "sota": 2.6,
     "poss": 43.2667,
-    "form": 13.0,
-    "elo": 1663.7,
+    "form": 10.0,
+    "elo": 1637.3,
     "home_adv": -0.1784,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Leeds",
-      "venue": "H",
-      "gf": 2,
-      "ga": 0
-     },
      {
       "date": "2026-11-08",
       "opp": "Ipswich",
@@ -145,28 +138,28 @@
       "venue": "H",
       "gf": 0,
       "ga": 0
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Hull",
+      "venue": "H",
+      "gf": 0,
+      "ga": 2
      }
     ]
    },
    "Brentford": {
     "display": "Brentford",
     "n": 5.0,
-    "gf": 2.2,
-    "ga": 0.6,
-    "sotf": 3.2,
-    "sota": 4.6,
+    "gf": 2.0,
+    "ga": 0.8,
+    "sotf": 3.8,
+    "sota": 5.8,
     "poss": 43.2667,
-    "form": 10.0,
-    "elo": 1641.5,
-    "home_adv": 0.1724,
+    "form": 8.0,
+    "elo": 1643.9,
+    "home_adv": 0.1056,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Nott'm Forest",
-      "venue": "H",
-      "gf": 2,
-      "ga": 0
-     },
      {
       "date": "2026-11-08",
       "opp": "Brighton",
@@ -191,6 +184,13 @@
      {
       "date": "2026-12-02",
       "opp": "Arsenal",
+      "venue": "H",
+      "gf": 1,
+      "ga": 1
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Man City",
       "venue": "H",
       "gf": 1,
       "ga": 1
@@ -200,22 +200,15 @@
    "Brighton": {
     "display": "Brighton & Hove Albion",
     "n": 5.0,
-    "gf": 0.6,
+    "gf": 0.4,
     "ga": 0.6,
-    "sotf": 5.6,
-    "sota": 3.4,
+    "sotf": 5.2,
+    "sota": 2.6,
     "poss": 43.2667,
-    "form": 7.0,
-    "elo": 1643.7,
-    "home_adv": 0.3448,
+    "form": 5.0,
+    "elo": 1642.5,
+    "home_adv": 0.4113,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Man City",
-      "venue": "A",
-      "gf": 1,
-      "ga": 0
-     },
      {
       "date": "2026-11-08",
       "opp": "Brentford",
@@ -243,28 +236,28 @@
       "venue": "A",
       "gf": 0,
       "ga": 0
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Nott'm Forest",
+      "venue": "A",
+      "gf": 0,
+      "ga": 0
      }
     ]
    },
    "Chelsea": {
     "display": "Chelsea",
     "n": 5.0,
-    "gf": 1.4,
+    "gf": 1.6,
     "ga": 1.8,
     "sotf": 6.0,
-    "sota": 4.8,
+    "sota": 4.2,
     "poss": 43.2667,
     "form": 6.0,
-    "elo": 1563.0,
-    "home_adv": 0.3103,
+    "elo": 1586.9,
+    "home_adv": 0.3239,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Man United",
-      "venue": "H",
-      "gf": 2,
-      "ga": 0
-     },
      {
       "date": "2026-11-08",
       "opp": "Sunderland",
@@ -292,28 +285,28 @@
       "venue": "H",
       "gf": 2,
       "ga": 1
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Liverpool",
+      "venue": "H",
+      "gf": 3,
+      "ga": 0
      }
     ]
    },
    "Coventry": {
     "display": "Coventry City",
     "n": 5.0,
-    "gf": 1.8,
-    "ga": 1.8,
-    "sotf": 5.2,
-    "sota": 4.4,
+    "gf": 1.4,
+    "ga": 2.2,
+    "sotf": 5.6,
+    "sota": 6.0,
     "poss": 43.2667,
-    "form": 9.0,
-    "elo": 1441.7,
-    "home_adv": 0.4784,
+    "form": 6.0,
+    "elo": 1432.6,
+    "home_adv": 0.5294,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Sunderland",
-      "venue": "H",
-      "gf": 3,
-      "ga": 1
-     },
      {
       "date": "2026-11-06",
       "opp": "Everton",
@@ -341,28 +334,28 @@
       "venue": "H",
       "gf": 2,
       "ga": 0
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Man United",
+      "venue": "A",
+      "gf": 1,
+      "ga": 3
      }
     ]
    },
    "Crystal Palace": {
     "display": "Crystal Palace",
     "n": 5.0,
-    "gf": 1.2,
-    "ga": 2.6,
-    "sotf": 3.8,
-    "sota": 7.8,
+    "gf": 1.8,
+    "ga": 2.8,
+    "sotf": 4.4,
+    "sota": 7.4,
     "poss": 43.2667,
-    "form": 0.0,
-    "elo": 1448.7,
-    "home_adv": -0.0801,
+    "form": 1.0,
+    "elo": 1455.0,
+    "home_adv": -0.0146,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Tottenham",
-      "venue": "A",
-      "gf": 0,
-      "ga": 2
-     },
      {
       "date": "2026-11-08",
       "opp": "Liverpool",
@@ -390,28 +383,28 @@
       "venue": "A",
       "gf": 1,
       "ga": 2
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Aston Villa",
+      "venue": "A",
+      "gf": 3,
+      "ga": 3
      }
     ]
    },
    "Everton": {
     "display": "Everton",
     "n": 5.0,
-    "gf": 1.2,
-    "ga": 1.6,
-    "sotf": 4.2,
-    "sota": 4.0,
+    "gf": 1.4,
+    "ga": 2.0,
+    "sotf": 4.4,
+    "sota": 4.8,
     "poss": 43.2667,
-    "form": 7.0,
-    "elo": 1546.3,
-    "home_adv": 0.0182,
+    "form": 5.0,
+    "elo": 1544.4,
+    "home_adv": 0.069,
     "last": [
-     {
-      "date": "2026-11-02",
-      "opp": "Newcastle",
-      "venue": "A",
-      "gf": 1,
-      "ga": 0
-     },
      {
       "date": "2026-11-06",
       "opp": "Coventry",
@@ -439,28 +432,28 @@
       "venue": "A",
       "gf": 1,
       "ga": 2
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Fulham",
+      "venue": "H",
+      "gf": 2,
+      "ga": 2
      }
     ]
    },
    "Fulham": {
     "display": "Fulham",
     "n": 5.0,
-    "gf": 1.0,
-    "ga": 1.2,
-    "sotf": 3.8,
-    "sota": 3.6,
+    "gf": 1.2,
+    "ga": 1.4,
+    "sotf": 4.0,
+    "sota": 4.2,
     "poss": 43.2667,
     "form": 4.0,
-    "elo": 1540.4,
-    "home_adv": 0.2414,
+    "elo": 1542.4,
+    "home_adv": 0.2948,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Aston Villa",
-      "venue": "A",
-      "gf": 1,
-      "ga": 1
-     },
      {
       "date": "2026-11-07",
       "opp": "Newcastle",
@@ -488,6 +481,13 @@
       "venue": "A",
       "gf": 1,
       "ga": 1
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Everton",
+      "venue": "A",
+      "gf": 2,
+      "ga": 2
      }
     ]
    },
@@ -495,21 +495,14 @@
     "display": "Hull City",
     "n": 5.0,
     "gf": 1.6,
-    "ga": 1.2,
-    "sotf": 4.2,
-    "sota": 5.8,
+    "ga": 0.8,
+    "sotf": 4.4,
+    "sota": 6.8,
     "poss": 43.2667,
-    "form": 8.0,
-    "elo": 1477.5,
-    "home_adv": 0.1595,
+    "form": 10.0,
+    "elo": 1503.9,
+    "home_adv": 0.0588,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Ipswich",
-      "venue": "H",
-      "gf": 2,
-      "ga": 2
-     },
      {
       "date": "2026-11-07",
       "opp": "Arsenal",
@@ -537,28 +530,28 @@
       "venue": "H",
       "gf": 1,
       "ga": 1
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Bournemouth",
+      "venue": "A",
+      "gf": 2,
+      "ga": 0
      }
     ]
    },
    "Ipswich": {
     "display": "Ipswich Town",
     "n": 5.0,
-    "gf": 1.0,
+    "gf": 0.8,
     "ga": 2.0,
-    "sotf": 3.0,
+    "sotf": 2.6,
     "sota": 6.4,
     "poss": 43.2667,
-    "form": 2.0,
-    "elo": 1392.0,
-    "home_adv": -0.0816,
+    "form": 1.0,
+    "elo": 1387.7,
+    "home_adv": -0.0582,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Hull",
-      "venue": "A",
-      "gf": 2,
-      "ga": 2
-     },
      {
       "date": "2026-11-08",
       "opp": "Bournemouth",
@@ -586,28 +579,28 @@
       "venue": "A",
       "gf": 0,
       "ga": 2
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Leeds",
+      "venue": "A",
+      "gf": 1,
+      "ga": 2
      }
     ]
    },
    "Leeds": {
     "display": "Leeds United",
     "n": 5.0,
-    "gf": 1.6,
-    "ga": 1.0,
-    "sotf": 4.0,
-    "sota": 3.6,
+    "gf": 2.0,
+    "ga": 0.8,
+    "sotf": 4.4,
+    "sota": 2.8,
     "poss": 43.2667,
-    "form": 9.0,
-    "elo": 1584.1,
+    "form": 12.0,
+    "elo": 1588.4,
     "home_adv": 0.5517,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Bournemouth",
-      "venue": "A",
-      "gf": 0,
-      "ga": 2
-     },
      {
       "date": "2026-11-07",
       "opp": "Tottenham",
@@ -635,6 +628,13 @@
       "venue": "A",
       "gf": 0,
       "ga": 2
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Ipswich",
+      "venue": "H",
+      "gf": 2,
+      "ga": 1
      }
     ]
    },
@@ -642,21 +642,14 @@
     "display": "Liverpool FC",
     "n": 5.0,
     "gf": 2.0,
-    "ga": 0.8,
-    "sotf": 5.8,
-    "sota": 3.8,
+    "ga": 1.2,
+    "sotf": 6.2,
+    "sota": 5.2,
     "poss": 43.2667,
     "form": 10.0,
-    "elo": 1702.5,
-    "home_adv": 0.091,
+    "elo": 1678.6,
+    "home_adv": 0.1724,
     "last": [
-     {
-      "date": "2026-11-01",
-      "opp": "Arsenal",
-      "venue": "H",
-      "gf": 0,
-      "ga": 1
-     },
      {
       "date": "2026-11-08",
       "opp": "Crystal Palace",
@@ -684,28 +677,28 @@
       "venue": "H",
       "gf": 2,
       "ga": 1
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Chelsea",
+      "venue": "A",
+      "gf": 0,
+      "ga": 3
      }
     ]
    },
    "Man City": {
     "display": "Manchester City",
     "n": 5.0,
-    "gf": 1.2,
+    "gf": 1.4,
     "ga": 1.4,
-    "sotf": 4.2,
-    "sota": 3.6,
+    "sotf": 4.4,
+    "sota": 3.8,
     "poss": 43.2667,
-    "form": 5.0,
-    "elo": 1773.9,
-    "home_adv": 0.2414,
+    "form": 6.0,
+    "elo": 1771.5,
+    "home_adv": 0.3103,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Brighton",
-      "venue": "H",
-      "gf": 0,
-      "ga": 1
-     },
      {
       "date": "2026-11-07",
       "opp": "Nott'm Forest",
@@ -733,28 +726,28 @@
       "venue": "H",
       "gf": 2,
       "ga": 0
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Brentford",
+      "venue": "A",
+      "gf": 1,
+      "ga": 1
      }
     ]
    },
    "Man United": {
     "display": "Manchester United",
     "n": 5.0,
-    "gf": 1.0,
-    "ga": 3.2,
-    "sotf": 5.6,
-    "sota": 7.2,
+    "gf": 1.6,
+    "ga": 3.0,
+    "sotf": 6.6,
+    "sota": 6.4,
     "poss": 43.2667,
-    "form": 1.0,
-    "elo": 1556.1,
-    "home_adv": 0.4138,
+    "form": 4.0,
+    "elo": 1565.1,
+    "home_adv": 0.4828,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Chelsea",
-      "venue": "A",
-      "gf": 0,
-      "ga": 2
-     },
      {
       "date": "2026-11-08",
       "opp": "Aston Villa",
@@ -782,6 +775,13 @@
       "venue": "A",
       "gf": 1,
       "ga": 2
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Coventry",
+      "venue": "H",
+      "gf": 3,
+      "ga": 1
      }
     ]
    },
@@ -790,20 +790,13 @@
     "n": 5.0,
     "gf": 1.2,
     "ga": 1.0,
-    "sotf": 3.4,
-    "sota": 5.0,
+    "sotf": 3.8,
+    "sota": 4.6,
     "poss": 43.2667,
     "form": 8.0,
-    "elo": 1581.0,
-    "home_adv": 0.1856,
+    "elo": 1565.0,
+    "home_adv": 0.1529,
     "last": [
-     {
-      "date": "2026-11-02",
-      "opp": "Everton",
-      "venue": "H",
-      "gf": 0,
-      "ga": 1
-     },
      {
       "date": "2026-11-07",
       "opp": "Fulham",
@@ -831,6 +824,13 @@
       "venue": "H",
       "gf": 2,
       "ga": 1
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Sunderland",
+      "venue": "H",
+      "gf": 0,
+      "ga": 1
      }
     ]
    },
@@ -838,21 +838,14 @@
     "display": "Nottingham Forest",
     "n": 5.0,
     "gf": 1.4,
-    "ga": 1.6,
-    "sotf": 3.6,
+    "ga": 1.2,
+    "sotf": 3.8,
     "sota": 4.2,
     "poss": 43.2667,
-    "form": 7.0,
-    "elo": 1551.8,
-    "home_adv": -0.091,
+    "form": 8.0,
+    "elo": 1553.0,
+    "home_adv": -0.0345,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Brentford",
-      "venue": "A",
-      "gf": 0,
-      "ga": 2
-     },
      {
       "date": "2026-11-07",
       "opp": "Man City",
@@ -880,6 +873,13 @@
       "venue": "A",
       "gf": 1,
       "ga": 1
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Brighton",
+      "venue": "H",
+      "gf": 0,
+      "ga": 0
      }
     ]
    },
@@ -887,21 +887,14 @@
     "display": "Sunderland",
     "n": 5.0,
     "gf": 0.6,
-    "ga": 1.4,
-    "sotf": 1.6,
+    "ga": 0.8,
+    "sotf": 1.8,
     "sota": 5.2,
     "poss": 43.2667,
-    "form": 4.0,
-    "elo": 1465.8,
-    "home_adv": 0.3858,
+    "form": 7.0,
+    "elo": 1481.8,
+    "home_adv": 0.3203,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Coventry",
-      "venue": "A",
-      "gf": 1,
-      "ga": 3
-     },
      {
       "date": "2026-11-08",
       "opp": "Chelsea",
@@ -929,28 +922,28 @@
       "venue": "A",
       "gf": 1,
       "ga": 2
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Newcastle",
+      "venue": "A",
+      "gf": 1,
+      "ga": 0
      }
     ]
    },
    "Tottenham": {
     "display": "Tottenham Hotspur",
     "n": 5.0,
-    "gf": 1.4,
-    "ga": 0.4,
-    "sotf": 5.4,
-    "sota": 2.2,
+    "gf": 1.2,
+    "ga": 0.6,
+    "sotf": 4.4,
+    "sota": 2.8,
     "poss": 43.2667,
-    "form": 10.0,
-    "elo": 1534.4,
-    "home_adv": 0.0,
+    "form": 8.0,
+    "elo": 1540.6,
+    "home_adv": -0.0073,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Crystal Palace",
-      "venue": "H",
-      "gf": 2,
-      "ga": 0
-     },
      {
       "date": "2026-11-07",
       "opp": "Leeds",
@@ -975,6 +968,13 @@
      {
       "date": "2026-12-03",
       "opp": "Fulham",
+      "venue": "H",
+      "gf": 1,
+      "ga": 1
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Arsenal",
       "venue": "H",
       "gf": 1,
       "ga": 1
@@ -1001,14 +1001,14 @@
    "Arsenal|Newcastle": 0.5556,
    "Arsenal|Nott'm Forest": 0.5556,
    "Arsenal|Sunderland": 0.5,
-   "Arsenal|Tottenham": 0.75,
+   "Arsenal|Tottenham": 0.6667,
    "Aston Villa|Arsenal": 0.4,
    "Aston Villa|Bournemouth": 0.5,
    "Aston Villa|Brentford": 0.4,
    "Aston Villa|Brighton": 0.4444,
    "Aston Villa|Chelsea": 0.375,
    "Aston Villa|Coventry": 0.3333,
-   "Aston Villa|Crystal Palace": 0.125,
+   "Aston Villa|Crystal Palace": 0.1111,
    "Aston Villa|Everton": 0.4444,
    "Aston Villa|Fulham": 0.5556,
    "Aston Villa|Hull": 0.25,
@@ -1030,7 +1030,7 @@
    "Bournemouth|Crystal Palace": 0.375,
    "Bournemouth|Everton": 0.5556,
    "Bournemouth|Fulham": 0.6,
-   "Bournemouth|Hull": 0.3333,
+   "Bournemouth|Hull": 0.25,
    "Bournemouth|Ipswich": 0.5,
    "Bournemouth|Leeds": 0.3333,
    "Bournemouth|Liverpool": 0.2222,
@@ -1053,7 +1053,7 @@
    "Brentford|Ipswich": 0.6,
    "Brentford|Leeds": 0.1667,
    "Brentford|Liverpool": 0.2222,
-   "Brentford|Man City": 0.1111,
+   "Brentford|Man City": 0.1,
    "Brentford|Man United": 0.4444,
    "Brentford|Newcastle": 0.5,
    "Brentford|Nott'm Forest": 0.4444,
@@ -1075,7 +1075,7 @@
    "Brighton|Man City": 0.4444,
    "Brighton|Man United": 0.375,
    "Brighton|Newcastle": 0.3333,
-   "Brighton|Nott'm Forest": 0.5,
+   "Brighton|Nott'm Forest": 0.4444,
    "Brighton|Sunderland": 0.5,
    "Brighton|Tottenham": 0.4444,
    "Chelsea|Arsenal": 0.1111,
@@ -1090,7 +1090,7 @@
    "Chelsea|Hull": 0.25,
    "Chelsea|Ipswich": 0.2,
    "Chelsea|Leeds": 0.1667,
-   "Chelsea|Liverpool": 0.375,
+   "Chelsea|Liverpool": 0.4444,
    "Chelsea|Man City": 0.125,
    "Chelsea|Man United": 0.4444,
    "Chelsea|Newcastle": 0.375,
@@ -1111,13 +1111,13 @@
    "Coventry|Leeds": 0.25,
    "Coventry|Liverpool": 0.3333,
    "Coventry|Man City": 0.25,
-   "Coventry|Man United": 0.3333,
+   "Coventry|Man United": 0.25,
    "Coventry|Newcastle": 0.5,
    "Coventry|Nott'm Forest": 0.5,
    "Coventry|Sunderland": 0.5,
    "Coventry|Tottenham": 0.25,
    "Crystal Palace|Arsenal": 0.125,
-   "Crystal Palace|Aston Villa": 0.5,
+   "Crystal Palace|Aston Villa": 0.4444,
    "Crystal Palace|Bournemouth": 0.125,
    "Crystal Palace|Brentford": 0.375,
    "Crystal Palace|Brighton": 0.4,
@@ -1143,7 +1143,7 @@
    "Everton|Chelsea": 0.3,
    "Everton|Coventry": 0.5,
    "Everton|Crystal Palace": 0.5556,
-   "Everton|Fulham": 0.5,
+   "Everton|Fulham": 0.4444,
    "Everton|Hull": 0.25,
    "Everton|Ipswich": 0.5,
    "Everton|Leeds": 0.2,
@@ -1162,7 +1162,7 @@
    "Fulham|Chelsea": 0.3333,
    "Fulham|Coventry": 0.5,
    "Fulham|Crystal Palace": 0.2222,
-   "Fulham|Everton": 0.125,
+   "Fulham|Everton": 0.1111,
    "Fulham|Hull": 0.5,
    "Fulham|Ipswich": 0.1667,
    "Fulham|Leeds": 0.4,
@@ -1175,7 +1175,7 @@
    "Fulham|Tottenham": 0.5556,
    "Hull|Arsenal": 0.25,
    "Hull|Aston Villa": 0.25,
-   "Hull|Bournemouth": 0.3333,
+   "Hull|Bournemouth": 0.5,
    "Hull|Brentford": 0.25,
    "Hull|Brighton": 0.5,
    "Hull|Chelsea": 0.25,
@@ -1203,7 +1203,7 @@
    "Ipswich|Everton": 0.1667,
    "Ipswich|Fulham": 0.3333,
    "Ipswich|Hull": 0.25,
-   "Ipswich|Leeds": 0.3333,
+   "Ipswich|Leeds": 0.25,
    "Ipswich|Liverpool": 0.1667,
    "Ipswich|Man City": 0.1667,
    "Ipswich|Man United": 0.1667,
@@ -1222,7 +1222,7 @@
    "Leeds|Everton": 0.4,
    "Leeds|Fulham": 0.4,
    "Leeds|Hull": 0.3333,
-   "Leeds|Ipswich": 0.3333,
+   "Leeds|Ipswich": 0.5,
    "Leeds|Liverpool": 0.2,
    "Leeds|Man City": 0.1667,
    "Leeds|Man United": 0.3333,
@@ -1235,7 +1235,7 @@
    "Liverpool|Bournemouth": 0.6667,
    "Liverpool|Brentford": 0.5556,
    "Liverpool|Brighton": 0.5556,
-   "Liverpool|Chelsea": 0.375,
+   "Liverpool|Chelsea": 0.3333,
    "Liverpool|Coventry": 0.3333,
    "Liverpool|Crystal Palace": 0.5,
    "Liverpool|Everton": 0.4444,
@@ -1252,7 +1252,7 @@
    "Man City|Arsenal": 0.2222,
    "Man City|Aston Villa": 0.3333,
    "Man City|Bournemouth": 0.5556,
-   "Man City|Brentford": 0.6667,
+   "Man City|Brentford": 0.6,
    "Man City|Brighton": 0.2222,
    "Man City|Chelsea": 0.5,
    "Man City|Coventry": 0.5,
@@ -1274,7 +1274,7 @@
    "Man United|Brentford": 0.3333,
    "Man United|Brighton": 0.5,
    "Man United|Chelsea": 0.3333,
-   "Man United|Coventry": 0.3333,
+   "Man United|Coventry": 0.5,
    "Man United|Crystal Palace": 0.375,
    "Man United|Everton": 0.4444,
    "Man United|Fulham": 0.4444,
@@ -1304,13 +1304,13 @@
    "Newcastle|Man City": 0.25,
    "Newcastle|Man United": 0.5556,
    "Newcastle|Nott'm Forest": 0.5556,
-   "Newcastle|Sunderland": 0.2,
+   "Newcastle|Sunderland": 0.1667,
    "Newcastle|Tottenham": 0.6,
    "Nott'm Forest|Arsenal": 0.1111,
    "Nott'm Forest|Aston Villa": 0.3333,
    "Nott'm Forest|Bournemouth": 0.1,
    "Nott'm Forest|Brentford": 0.4444,
-   "Nott'm Forest|Brighton": 0.25,
+   "Nott'm Forest|Brighton": 0.2222,
    "Nott'm Forest|Chelsea": 0.3333,
    "Nott'm Forest|Coventry": 0.25,
    "Nott'm Forest|Crystal Palace": 0.2222,
@@ -1341,10 +1341,10 @@
    "Sunderland|Liverpool": 0.1667,
    "Sunderland|Man City": 0.1667,
    "Sunderland|Man United": 0.2,
-   "Sunderland|Newcastle": 0.6,
+   "Sunderland|Newcastle": 0.6667,
    "Sunderland|Nott'm Forest": 0.4,
    "Sunderland|Tottenham": 0.3333,
-   "Tottenham|Arsenal": 0.125,
+   "Tottenham|Arsenal": 0.1111,
    "Tottenham|Aston Villa": 0.4444,
    "Tottenham|Bournemouth": 0.25,
    "Tottenham|Brentford": 0.5556,
@@ -1769,6 +1769,10 @@
     {
      "date": "2026-02-22",
      "winner": "Arsenal"
+    },
+    {
+     "date": "2026-12-06",
+     "winner": null
     }
    ],
    "Aston Villa|Bournemouth": [
@@ -1890,6 +1894,10 @@
     },
     {
      "date": "2026-01-07",
+     "winner": null
+    },
+    {
+     "date": "2026-12-05",
      "winner": null
     }
    ],
@@ -2301,6 +2309,12 @@
      "winner": "Bournemouth"
     }
    ],
+   "Bournemouth|Hull": [
+    {
+     "date": "2026-12-05",
+     "winner": "Hull"
+    }
+   ],
    "Bournemouth|Ipswich": [
     {
      "date": "2024-12-08",
@@ -2705,6 +2719,10 @@
     {
      "date": "2026-05-09",
      "winner": "Man City"
+    },
+    {
+     "date": "2026-12-05",
+     "winner": null
     }
    ],
    "Brentford|Man United": [
@@ -3077,6 +3095,10 @@
     {
      "date": "2026-03-01",
      "winner": "Brighton"
+    },
+    {
+     "date": "2026-12-05",
+     "winner": null
     }
    ],
    "Brighton|Sunderland": [
@@ -3255,6 +3277,10 @@
     {
      "date": "2026-05-09",
      "winner": null
+    },
+    {
+     "date": "2026-12-05",
+     "winner": "Chelsea"
     }
    ],
    "Chelsea|Man City": [
@@ -3433,6 +3459,12 @@
     {
      "date": "2026-09-05",
      "winner": "Man City"
+    }
+   ],
+   "Coventry|Man United": [
+    {
+     "date": "2026-12-05",
+     "winner": "Man United"
     }
    ],
    "Coventry|Newcastle": [
@@ -3735,6 +3767,10 @@
     {
      "date": "2026-02-07",
      "winner": "Everton"
+    },
+    {
+     "date": "2026-12-06",
+     "winner": null
     }
    ],
    "Everton|Hull": [
@@ -4155,6 +4191,12 @@
     {
      "date": "2026-12-02",
      "winner": null
+    }
+   ],
+   "Ipswich|Leeds": [
+    {
+     "date": "2026-12-05",
+     "winner": "Leeds"
     }
    ],
    "Ipswich|Liverpool": [
@@ -4709,6 +4751,10 @@
     {
      "date": "2026-03-22",
      "winner": "Sunderland"
+    },
+    {
+     "date": "2026-12-06",
+     "winner": "Sunderland"
     }
    ],
    "Newcastle|Tottenham": [
@@ -4796,29 +4842,22 @@
     }
    ]
   },
-  "home_adv_league": 0.3079
+  "home_adv_league": 0.3395
  },
  "La Liga": {
   "teams": {
    "Alaves": {
     "display": "Deportivo Alavés",
     "n": 5.0,
-    "gf": 1.4,
-    "ga": 1.8,
-    "sotf": 3.8,
-    "sota": 4.4,
+    "gf": 1.6,
+    "ga": 2.0,
+    "sotf": 4.0,
+    "sota": 4.8,
     "poss": 43.2667,
     "form": 8.0,
-    "elo": 1513.1,
-    "home_adv": 0.3793,
+    "elo": 1510.2,
+    "home_adv": 0.3103,
     "last": [
-     {
-      "date": "2026-10-23",
-      "opp": "Malaga",
-      "venue": "H",
-      "gf": 1,
-      "ga": 1
-     },
      {
       "date": "2026-10-31",
       "opp": "Barcelona",
@@ -4846,28 +4885,28 @@
       "venue": "A",
       "gf": 2,
       "ga": 1
+     },
+     {
+      "date": "2026-12-04",
+      "opp": "Espanol",
+      "venue": "H",
+      "gf": 2,
+      "ga": 2
      }
     ]
    },
    "Ath Bilbao": {
     "display": "Athletic Club",
     "n": 5.0,
-    "gf": 2.2,
-    "ga": 1.2,
-    "sotf": 5.0,
-    "sota": 3.8,
+    "gf": 1.6,
+    "ga": 1.4,
+    "sotf": 5.2,
+    "sota": 4.2,
     "poss": 43.2667,
-    "form": 10.0,
-    "elo": 1528.7,
-    "home_adv": 0.3103,
+    "form": 8.0,
+    "elo": 1535.0,
+    "home_adv": 0.3676,
     "last": [
-     {
-      "date": "2026-10-25",
-      "opp": "Getafe",
-      "venue": "H",
-      "gf": 4,
-      "ga": 0
-     },
      {
       "date": "2026-11-01",
       "opp": "Sociedad",
@@ -4895,28 +4934,28 @@
       "venue": "A",
       "gf": 4,
       "ga": 3
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Real Madrid",
+      "venue": "H",
+      "gf": 1,
+      "ga": 1
      }
     ]
    },
    "Ath Madrid": {
     "display": "Atlético Madrid",
     "n": 5.0,
-    "gf": 2.0,
-    "ga": 1.2,
-    "sotf": 5.6,
-    "sota": 4.2,
+    "gf": 2.6,
+    "ga": 2.4,
+    "sotf": 6.0,
+    "sota": 5.2,
     "poss": 43.2667,
-    "form": 9.0,
-    "elo": 1707.3,
-    "home_adv": 0.334,
+    "form": 6.0,
+    "elo": 1692.1,
+    "home_adv": 0.2002,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Levante",
-      "venue": "A",
-      "gf": 2,
-      "ga": 0
-     },
      {
       "date": "2026-11-08",
       "opp": "Barcelona",
@@ -4944,28 +4983,28 @@
       "venue": "A",
       "gf": 1,
       "ga": 2
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Betis",
+      "venue": "H",
+      "gf": 5,
+      "ga": 6
      }
     ]
    },
    "Barcelona": {
     "display": "FC Barcelona",
     "n": 5.0,
-    "gf": 3.6,
+    "gf": 3.2,
     "ga": 1.2,
-    "sotf": 7.8,
-    "sota": 3.8,
+    "sotf": 7.6,
+    "sota": 4.2,
     "poss": 43.2667,
     "form": 15.0,
-    "elo": 1891.6,
-    "home_adv": 0.3103,
+    "elo": 1894.4,
+    "home_adv": 0.3385,
     "last": [
-     {
-      "date": "2026-10-31",
-      "opp": "Alaves",
-      "venue": "H",
-      "gf": 6,
-      "ga": 1
-     },
      {
       "date": "2026-11-08",
       "opp": "Ath Madrid",
@@ -4993,28 +5032,28 @@
       "venue": "H",
       "gf": 2,
       "ga": 1
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Celta",
+      "venue": "H",
+      "gf": 4,
+      "ga": 1
      }
     ]
    },
    "Betis": {
     "display": "Real Betis",
     "n": 5.0,
-    "gf": 1.0,
-    "ga": 0.6,
-    "sotf": 5.0,
-    "sota": 4.0,
+    "gf": 2.2,
+    "ga": 1.6,
+    "sotf": 6.4,
+    "sota": 4.6,
     "poss": 43.2667,
-    "form": 8.0,
-    "elo": 1625.4,
-    "home_adv": 0.4483,
+    "form": 10.0,
+    "elo": 1640.5,
+    "home_adv": 0.4659,
     "last": [
-     {
-      "date": "2026-10-25",
-      "opp": "Celta",
-      "venue": "A",
-      "gf": 0,
-      "ga": 0
-     },
      {
       "date": "2026-10-31",
       "opp": "Malaga",
@@ -5042,28 +5081,28 @@
       "venue": "H",
       "gf": 0,
       "ga": 1
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Ath Madrid",
+      "venue": "A",
+      "gf": 6,
+      "ga": 5
      }
     ]
    },
    "Celta": {
     "display": "Celta Vigo",
     "n": 5.0,
-    "gf": 0.4,
-    "ga": 1.4,
-    "sotf": 3.8,
-    "sota": 3.8,
+    "gf": 0.6,
+    "ga": 2.2,
+    "sotf": 4.0,
+    "sota": 4.6,
     "poss": 43.2667,
-    "form": 2.0,
-    "elo": 1505.7,
-    "home_adv": 0.1034,
+    "form": 1.0,
+    "elo": 1502.9,
+    "home_adv": 0.2069,
     "last": [
-     {
-      "date": "2026-10-25",
-      "opp": "Betis",
-      "venue": "H",
-      "gf": 0,
-      "ga": 0
-     },
      {
       "date": "2026-10-31",
       "opp": "Vallecano",
@@ -5091,28 +5130,28 @@
       "venue": "H",
       "gf": 1,
       "ga": 2
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Barcelona",
+      "venue": "A",
+      "gf": 1,
+      "ga": 4
      }
     ]
    },
    "Elche": {
     "display": "Elche",
     "n": 5.0,
-    "gf": 1.2,
-    "ga": 1.4,
-    "sotf": 4.0,
-    "sota": 4.6,
+    "gf": 0.6,
+    "ga": 1.8,
+    "sotf": 3.0,
+    "sota": 4.4,
     "poss": 43.2667,
-    "form": 4.0,
-    "elo": 1463.2,
-    "home_adv": 0.2759,
+    "form": 1.0,
+    "elo": 1448.9,
+    "home_adv": 0.2366,
     "last": [
-     {
-      "date": "2026-10-24",
-      "opp": "Vallecano",
-      "venue": "A",
-      "gf": 3,
-      "ga": 0
-     },
      {
       "date": "2026-11-01",
       "opp": "Valencia",
@@ -5140,28 +5179,28 @@
       "venue": "H",
       "gf": 2,
       "ga": 3
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Osasuna",
+      "venue": "A",
+      "gf": 0,
+      "ga": 2
      }
     ]
    },
    "Espanol": {
     "display": "Espanyol",
     "n": 5.0,
-    "gf": 0.6,
+    "gf": 0.8,
     "ga": 0.4,
-    "sotf": 2.8,
-    "sota": 4.6,
+    "sotf": 3.6,
+    "sota": 3.8,
     "poss": 43.2667,
-    "form": 8.0,
-    "elo": 1472.0,
-    "home_adv": -0.1383,
+    "form": 9.0,
+    "elo": 1475.0,
+    "home_adv": -0.2166,
     "last": [
-     {
-      "date": "2026-10-24",
-      "opp": "Santander",
-      "venue": "A",
-      "gf": 1,
-      "ga": 2
-     },
      {
       "date": "2026-10-30",
       "opp": "Villarreal",
@@ -5189,6 +5228,13 @@
       "venue": "H",
       "gf": 0,
       "ga": 0
+     },
+     {
+      "date": "2026-12-04",
+      "opp": "Alaves",
+      "venue": "A",
+      "gf": 2,
+      "ga": 2
      }
     ]
    },
@@ -5196,21 +5242,14 @@
     "display": "Getafe",
     "n": 5.0,
     "gf": 0.6,
-    "ga": 2.0,
-    "sotf": 2.2,
-    "sota": 5.6,
+    "ga": 1.8,
+    "sotf": 2.8,
+    "sota": 5.4,
     "poss": 43.2667,
     "form": 4.0,
-    "elo": 1469.0,
-    "home_adv": 0.4138,
+    "elo": 1448.9,
+    "home_adv": 0.3349,
     "last": [
-     {
-      "date": "2026-10-25",
-      "opp": "Ath Bilbao",
-      "venue": "A",
-      "gf": 0,
-      "ga": 4
-     },
      {
       "date": "2026-11-01",
       "opp": "Sevilla",
@@ -5238,28 +5277,28 @@
       "venue": "A",
       "gf": 0,
       "ga": 0
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Valencia",
+      "venue": "H",
+      "gf": 0,
+      "ga": 3
      }
     ]
    },
    "La Coruna": {
     "display": "Deportivo de A Coruña",
     "n": 5.0,
-    "gf": 0.8,
+    "gf": 1.2,
     "ga": 2.0,
     "sotf": 4.0,
-    "sota": 6.0,
+    "sota": 6.4,
     "poss": 43.2667,
-    "form": 4.0,
-    "elo": 1420.4,
-    "home_adv": 0.1765,
+    "form": 7.0,
+    "elo": 1434.5,
+    "home_adv": 0.0689,
     "last": [
-     {
-      "date": "2026-10-24",
-      "opp": "Ath Madrid",
-      "venue": "A",
-      "gf": 0,
-      "ga": 1
-     },
      {
       "date": "2026-11-02",
       "opp": "Osasuna",
@@ -5287,6 +5326,13 @@
       "venue": "H",
       "gf": 1,
       "ga": 5
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Santander",
+      "venue": "A",
+      "gf": 2,
+      "ga": 1
      }
     ]
    },
@@ -5295,20 +5341,13 @@
     "n": 5.0,
     "gf": 0.6,
     "ga": 1.6,
-    "sotf": 2.2,
-    "sota": 5.2,
+    "sotf": 2.6,
+    "sota": 6.0,
     "poss": 43.2667,
     "form": 2.0,
-    "elo": 1460.1,
+    "elo": 1452.7,
     "home_adv": 0.6443,
     "last": [
-     {
-      "date": "2026-10-25",
-      "opp": "Sociedad",
-      "venue": "A",
-      "gf": 1,
-      "ga": 2
-     },
      {
       "date": "2026-10-31",
       "opp": "Ath Madrid",
@@ -5336,6 +5375,13 @@
       "venue": "H",
       "gf": 1,
       "ga": 3
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Vallecano",
+      "venue": "A",
+      "gf": 1,
+      "ga": 2
      }
     ]
    },
@@ -5343,21 +5389,14 @@
     "display": "Málaga CF",
     "n": 5.0,
     "gf": 1.2,
-    "ga": 2.0,
-    "sotf": 4.2,
-    "sota": 5.4,
+    "ga": 3.0,
+    "sotf": 3.8,
+    "sota": 6.4,
     "poss": 43.2667,
-    "form": 1.0,
-    "elo": 1331.5,
-    "home_adv": 0.0588,
+    "form": 0.0,
+    "elo": 1322.5,
+    "home_adv": 0.0765,
     "last": [
-     {
-      "date": "2026-10-23",
-      "opp": "Alaves",
-      "venue": "A",
-      "gf": 1,
-      "ga": 1
-     },
      {
       "date": "2026-10-31",
       "opp": "Betis",
@@ -5385,28 +5424,28 @@
       "venue": "H",
       "gf": 3,
       "ga": 4
+     },
+     {
+      "date": "2026-12-07",
+      "opp": "Sevilla",
+      "venue": "A",
+      "gf": 1,
+      "ga": 6
      }
     ]
    },
    "Osasuna": {
     "display": "Osasuna",
     "n": 5.0,
-    "gf": 0.8,
-    "ga": 1.2,
-    "sotf": 3.2,
-    "sota": 4.2,
+    "gf": 1.2,
+    "ga": 0.8,
+    "sotf": 3.6,
+    "sota": 3.6,
     "poss": 43.2667,
-    "form": 5.0,
-    "elo": 1456.2,
+    "form": 8.0,
+    "elo": 1470.5,
     "home_adv": 0.677,
     "last": [
-     {
-      "date": "2026-10-26",
-      "opp": "Sevilla",
-      "venue": "A",
-      "gf": 0,
-      "ga": 2
-     },
      {
       "date": "2026-11-02",
       "opp": "La Coruna",
@@ -5434,28 +5473,28 @@
       "venue": "A",
       "gf": 1,
       "ga": 1
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Elche",
+      "venue": "H",
+      "gf": 2,
+      "ga": 0
      }
     ]
    },
    "Real Madrid": {
     "display": "Real Madrid",
     "n": 5.0,
-    "gf": 2.6,
-    "ga": 0.6,
-    "sotf": 8.2,
-    "sota": 2.4,
+    "gf": 2.2,
+    "ga": 0.8,
+    "sotf": 7.4,
+    "sota": 3.2,
     "poss": 43.2667,
-    "form": 12.0,
-    "elo": 1806.7,
-    "home_adv": 0.2584,
+    "form": 10.0,
+    "elo": 1800.5,
+    "home_adv": 0.3793,
     "last": [
-     {
-      "date": "2026-11-01",
-      "opp": "Santander",
-      "venue": "A",
-      "gf": 3,
-      "ga": 0
-     },
      {
       "date": "2026-11-07",
       "opp": "Valencia",
@@ -5483,28 +5522,28 @@
       "venue": "A",
       "gf": 4,
       "ga": 0
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Ath Bilbao",
+      "venue": "A",
+      "gf": 1,
+      "ga": 1
      }
     ]
    },
    "Santander": {
     "display": "Real Racing Club",
     "n": 5.0,
-    "gf": 2.0,
-    "ga": 1.6,
-    "sotf": 6.6,
-    "sota": 5.2,
+    "gf": 1.8,
+    "ga": 1.8,
+    "sotf": 6.0,
+    "sota": 6.0,
     "poss": 43.2667,
-    "form": 12.0,
-    "elo": 1464.4,
-    "home_adv": 0.4706,
+    "form": 9.0,
+    "elo": 1450.3,
+    "home_adv": 0.3827,
     "last": [
-     {
-      "date": "2026-10-24",
-      "opp": "Espanol",
-      "venue": "H",
-      "gf": 2,
-      "ga": 1
-     },
      {
       "date": "2026-11-01",
       "opp": "Real Madrid",
@@ -5532,28 +5571,28 @@
       "venue": "A",
       "gf": 3,
       "ga": 1
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "La Coruna",
+      "venue": "H",
+      "gf": 1,
+      "ga": 2
      }
     ]
    },
    "Sevilla": {
     "display": "Sevilla",
     "n": 5.0,
-    "gf": 1.6,
-    "ga": 1.2,
-    "sotf": 5.4,
-    "sota": 4.2,
+    "gf": 2.4,
+    "ga": 1.4,
+    "sotf": 5.8,
+    "sota": 4.0,
     "poss": 43.2667,
     "form": 8.0,
-    "elo": 1511.9,
-    "home_adv": 0.3103,
+    "elo": 1521.0,
+    "home_adv": 0.3567,
     "last": [
-     {
-      "date": "2026-10-26",
-      "opp": "Osasuna",
-      "venue": "H",
-      "gf": 2,
-      "ga": 0
-     },
      {
       "date": "2026-11-01",
       "opp": "Getafe",
@@ -5581,6 +5620,13 @@
       "venue": "A",
       "gf": 4,
       "ga": 2
+     },
+     {
+      "date": "2026-12-07",
+      "opp": "Malaga",
+      "venue": "H",
+      "gf": 6,
+      "ga": 1
      }
     ]
    },
@@ -5588,21 +5634,14 @@
     "display": "Real Sociedad",
     "n": 5.0,
     "gf": 1.2,
-    "ga": 2.6,
-    "sotf": 5.4,
-    "sota": 6.0,
+    "ga": 2.8,
+    "sotf": 4.8,
+    "sota": 6.8,
     "poss": 43.2667,
     "form": 3.0,
-    "elo": 1502.7,
-    "home_adv": 0.3203,
+    "elo": 1493.8,
+    "home_adv": 0.4138,
     "last": [
-     {
-      "date": "2026-11-01",
-      "opp": "Ath Bilbao",
-      "venue": "A",
-      "gf": 1,
-      "ga": 2
-     },
      {
       "date": "2026-11-08",
       "opp": "Vallecano",
@@ -5630,28 +5669,28 @@
       "venue": "H",
       "gf": 0,
       "ga": 4
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Villarreal",
+      "venue": "A",
+      "gf": 1,
+      "ga": 3
      }
     ]
    },
    "Valencia": {
     "display": "Valencia",
     "n": 5.0,
-    "gf": 0.8,
-    "ga": 1.2,
-    "sotf": 3.0,
-    "sota": 5.4,
+    "gf": 1.2,
+    "ga": 0.8,
+    "sotf": 2.6,
+    "sota": 5.6,
     "poss": 43.2667,
-    "form": 7.0,
-    "elo": 1507.8,
-    "home_adv": -0.2257,
+    "form": 10.0,
+    "elo": 1528.0,
+    "home_adv": -0.2759,
     "last": [
-     {
-      "date": "2026-10-24",
-      "opp": "Villarreal",
-      "venue": "H",
-      "gf": 1,
-      "ga": 2
-     },
      {
       "date": "2026-11-01",
       "opp": "Elche",
@@ -5679,28 +5718,28 @@
       "venue": "H",
       "gf": 1,
       "ga": 1
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Getafe",
+      "venue": "A",
+      "gf": 3,
+      "ga": 0
      }
     ]
    },
    "Vallecano": {
     "display": "Rayo Vallecano",
     "n": 5.0,
-    "gf": 0.8,
-    "ga": 1.0,
-    "sotf": 5.0,
-    "sota": 3.8,
+    "gf": 1.2,
+    "ga": 0.6,
+    "sotf": 5.4,
+    "sota": 2.8,
     "poss": 43.2667,
-    "form": 6.0,
-    "elo": 1525.5,
-    "home_adv": 0.637,
+    "form": 9.0,
+    "elo": 1532.8,
+    "home_adv": 0.7025,
     "last": [
-     {
-      "date": "2026-10-24",
-      "opp": "Elche",
-      "venue": "H",
-      "gf": 0,
-      "ga": 3
-     },
      {
       "date": "2026-10-31",
       "opp": "Celta",
@@ -5728,28 +5767,28 @@
       "venue": "A",
       "gf": 1,
       "ga": 0
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Levante",
+      "venue": "H",
+      "gf": 2,
+      "ga": 1
      }
     ]
    },
    "Villarreal": {
     "display": "Villarreal",
     "n": 5.0,
-    "gf": 1.6,
+    "gf": 1.8,
     "ga": 1.2,
-    "sotf": 3.6,
-    "sota": 4.2,
+    "sotf": 4.4,
+    "sota": 3.6,
     "poss": 43.2667,
     "form": 9.0,
-    "elo": 1620.5,
+    "elo": 1629.4,
     "home_adv": 0.4513,
     "last": [
-     {
-      "date": "2026-10-24",
-      "opp": "Valencia",
-      "venue": "A",
-      "gf": 2,
-      "ga": 1
-     },
      {
       "date": "2026-10-30",
       "opp": "Espanol",
@@ -5777,6 +5816,13 @@
       "venue": "A",
       "gf": 2,
       "ga": 1
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Sociedad",
+      "venue": "H",
+      "gf": 3,
+      "ga": 1
      }
     ]
    }
@@ -5788,7 +5834,7 @@
    "Alaves|Betis": 0.375,
    "Alaves|Celta": 0.3333,
    "Alaves|Elche": 0.4,
-   "Alaves|Espanol": 0.4286,
+   "Alaves|Espanol": 0.375,
    "Alaves|Getafe": 0.3333,
    "Alaves|La Coruna": 0.5,
    "Alaves|Levante": 0.4,
@@ -5813,7 +5859,7 @@
    "Ath Bilbao|Levante": 0.5,
    "Ath Bilbao|Malaga": 0.5,
    "Ath Bilbao|Osasuna": 0.3333,
-   "Ath Bilbao|Real Madrid": 0.25,
+   "Ath Bilbao|Real Madrid": 0.2222,
    "Ath Bilbao|Santander": 0.3333,
    "Ath Bilbao|Sevilla": 0.5,
    "Ath Bilbao|Sociedad": 0.4444,
@@ -5823,7 +5869,7 @@
    "Ath Madrid|Alaves": 0.4444,
    "Ath Madrid|Ath Bilbao": 0.5,
    "Ath Madrid|Barcelona": 0.2,
-   "Ath Madrid|Betis": 0.5,
+   "Ath Madrid|Betis": 0.4444,
    "Ath Madrid|Celta": 0.375,
    "Ath Madrid|Elche": 0.3333,
    "Ath Madrid|Espanol": 0.375,
@@ -5843,7 +5889,7 @@
    "Barcelona|Ath Bilbao": 0.6667,
    "Barcelona|Ath Madrid": 0.7,
    "Barcelona|Betis": 0.5556,
-   "Barcelona|Celta": 0.625,
+   "Barcelona|Celta": 0.6667,
    "Barcelona|Elche": 0.6667,
    "Barcelona|Espanol": 0.7143,
    "Barcelona|Getafe": 0.6667,
@@ -5860,7 +5906,7 @@
    "Barcelona|Villarreal": 0.5556,
    "Betis|Alaves": 0.25,
    "Betis|Ath Bilbao": 0.25,
-   "Betis|Ath Madrid": 0.375,
+   "Betis|Ath Madrid": 0.4444,
    "Betis|Barcelona": 0.1111,
    "Betis|Celta": 0.2,
    "Betis|Elche": 0.5,
@@ -5880,7 +5926,7 @@
    "Celta|Alaves": 0.4444,
    "Celta|Ath Bilbao": 0.3333,
    "Celta|Ath Madrid": 0.25,
-   "Celta|Barcelona": 0.125,
+   "Celta|Barcelona": 0.1111,
    "Celta|Betis": 0.3,
    "Celta|Elche": 0.3333,
    "Celta|Espanol": 0.1429,
@@ -5907,7 +5953,7 @@
    "Elche|La Coruna": 0.25,
    "Elche|Levante": 0.3333,
    "Elche|Malaga": 0.3333,
-   "Elche|Osasuna": 0.2,
+   "Elche|Osasuna": 0.1667,
    "Elche|Real Madrid": 0.1667,
    "Elche|Santander": 0.25,
    "Elche|Sevilla": 0.2,
@@ -5915,7 +5961,7 @@
    "Elche|Valencia": 0.3333,
    "Elche|Vallecano": 0.5,
    "Elche|Villarreal": 0.1667,
-   "Espanol|Alaves": 0.4286,
+   "Espanol|Alaves": 0.375,
    "Espanol|Ath Bilbao": 0.5,
    "Espanol|Ath Madrid": 0.25,
    "Espanol|Barcelona": 0.1429,
@@ -5950,7 +5996,7 @@
    "Getafe|Santander": 0.5,
    "Getafe|Sevilla": 0.4,
    "Getafe|Sociedad": 0.375,
-   "Getafe|Valencia": 0.2222,
+   "Getafe|Valencia": 0.1111,
    "Getafe|Vallecano": 0.1,
    "Getafe|Villarreal": 0.2222,
    "La Coruna|Alaves": 0.25,
@@ -5966,7 +6012,7 @@
    "La Coruna|Malaga": 0.25,
    "La Coruna|Osasuna": 0.5,
    "La Coruna|Real Madrid": 0.3333,
-   "La Coruna|Santander": 0.3333,
+   "La Coruna|Santander": 0.5,
    "La Coruna|Sevilla": 0.25,
    "La Coruna|Sociedad": 0.25,
    "La Coruna|Valencia": 0.5,
@@ -5989,7 +6035,7 @@
    "Levante|Sevilla": 0.5,
    "Levante|Sociedad": 0.1667,
    "Levante|Valencia": 0.2,
-   "Levante|Vallecano": 0.2,
+   "Levante|Vallecano": 0.1667,
    "Levante|Villarreal": 0.1667,
    "Malaga|Alaves": 0.25,
    "Malaga|Ath Bilbao": 0.25,
@@ -6005,7 +6051,7 @@
    "Malaga|Osasuna": 0.25,
    "Malaga|Real Madrid": 0.25,
    "Malaga|Santander": 0.25,
-   "Malaga|Sevilla": 0.3333,
+   "Malaga|Sevilla": 0.25,
    "Malaga|Sociedad": 0.25,
    "Malaga|Valencia": 0.3333,
    "Malaga|Vallecano": 0.3333,
@@ -6016,7 +6062,7 @@
    "Osasuna|Barcelona": 0.25,
    "Osasuna|Betis": 0.1111,
    "Osasuna|Celta": 0.4444,
-   "Osasuna|Elche": 0.2,
+   "Osasuna|Elche": 0.3333,
    "Osasuna|Espanol": 0.25,
    "Osasuna|Getafe": 0.4444,
    "Osasuna|La Coruna": 0.25,
@@ -6030,7 +6076,7 @@
    "Osasuna|Vallecano": 0.4,
    "Osasuna|Villarreal": 0.125,
    "Real Madrid|Alaves": 0.7,
-   "Real Madrid|Ath Bilbao": 0.625,
+   "Real Madrid|Ath Bilbao": 0.5556,
    "Real Madrid|Ath Madrid": 0.2222,
    "Real Madrid|Barcelona": 0.4444,
    "Real Madrid|Betis": 0.3,
@@ -6057,7 +6103,7 @@
    "Santander|Elche": 0.5,
    "Santander|Espanol": 0.5,
    "Santander|Getafe": 0.25,
-   "Santander|La Coruna": 0.3333,
+   "Santander|La Coruna": 0.25,
    "Santander|Levante": 0.5,
    "Santander|Malaga": 0.5,
    "Santander|Osasuna": 0.25,
@@ -6078,7 +6124,7 @@
    "Sevilla|Getafe": 0.4,
    "Sevilla|La Coruna": 0.5,
    "Sevilla|Levante": 0.1667,
-   "Sevilla|Malaga": 0.3333,
+   "Sevilla|Malaga": 0.5,
    "Sevilla|Osasuna": 0.3333,
    "Sevilla|Real Madrid": 0.1111,
    "Sevilla|Santander": 0.3333,
@@ -6104,7 +6150,7 @@
    "Sociedad|Sevilla": 0.3333,
    "Sociedad|Valencia": 0.4444,
    "Sociedad|Vallecano": 0.2222,
-   "Sociedad|Villarreal": 0.3333,
+   "Sociedad|Villarreal": 0.3,
    "Valencia|Alaves": 0.3333,
    "Valencia|Ath Bilbao": 0.4444,
    "Valencia|Ath Madrid": 0.125,
@@ -6113,7 +6159,7 @@
    "Valencia|Celta": 0.2222,
    "Valencia|Elche": 0.3333,
    "Valencia|Espanol": 0.2857,
-   "Valencia|Getafe": 0.5556,
+   "Valencia|Getafe": 0.6667,
    "Valencia|La Coruna": 0.25,
    "Valencia|Levante": 0.6,
    "Valencia|Malaga": 0.3333,
@@ -6134,7 +6180,7 @@
    "Vallecano|Espanol": 0.375,
    "Vallecano|Getafe": 0.4,
    "Vallecano|La Coruna": 0.3333,
-   "Vallecano|Levante": 0.4,
+   "Vallecano|Levante": 0.5,
    "Vallecano|Malaga": 0.3333,
    "Vallecano|Osasuna": 0.3,
    "Vallecano|Real Madrid": 0.1111,
@@ -6159,7 +6205,7 @@
    "Villarreal|Real Madrid": 0.1,
    "Villarreal|Santander": 0.25,
    "Villarreal|Sevilla": 0.625,
-   "Villarreal|Sociedad": 0.4444,
+   "Villarreal|Sociedad": 0.5,
    "Villarreal|Valencia": 0.5,
    "Villarreal|Vallecano": 0.5
   },
@@ -6316,6 +6362,10 @@
     {
      "date": "2026-01-30",
      "winner": "Alaves"
+    },
+    {
+     "date": "2026-12-04",
+     "winner": null
     }
    ],
    "Alaves|Getafe": [
@@ -6790,6 +6840,10 @@
     {
      "date": "2026-05-23",
      "winner": "Real Madrid"
+    },
+    {
+     "date": "2026-12-06",
+     "winner": null
     }
    ],
    "Ath Bilbao|Sevilla": [
@@ -6967,6 +7021,10 @@
     },
     {
      "date": "2026-02-08",
+     "winner": "Betis"
+    },
+    {
+     "date": "2026-12-06",
      "winner": "Betis"
     }
    ],
@@ -7307,6 +7365,10 @@
     },
     {
      "date": "2026-04-22",
+     "winner": "Barcelona"
+    },
+    {
+     "date": "2026-12-05",
      "winner": "Barcelona"
     }
    ],
@@ -8198,6 +8260,10 @@
     {
      "date": "2026-02-13",
      "winner": null
+    },
+    {
+     "date": "2026-12-06",
+     "winner": "Osasuna"
     }
    ],
    "Elche|Real Madrid": [
@@ -8620,10 +8686,6 @@
    ],
    "Getafe|Valencia": [
     {
-     "date": "2023-12-08",
-     "winner": "Getafe"
-    },
-    {
      "date": "2024-03-09",
      "winner": "Valencia"
     },
@@ -8641,6 +8703,10 @@
     },
     {
      "date": "2026-01-18",
+     "winner": "Valencia"
+    },
+    {
+     "date": "2026-12-06",
      "winner": "Valencia"
     }
    ],
@@ -8715,6 +8781,12 @@
    "La Coruna|Osasuna": [
     {
      "date": "2026-11-02",
+     "winner": "La Coruna"
+    }
+   ],
+   "La Coruna|Santander": [
+    {
+     "date": "2026-12-05",
      "winner": "La Coruna"
     }
    ],
@@ -8824,6 +8896,10 @@
     {
      "date": "2026-03-16",
      "winner": null
+    },
+    {
+     "date": "2026-12-05",
+     "winner": "Vallecano"
     }
    ],
    "Levante|Villarreal": [
@@ -8856,6 +8932,12 @@
     {
      "date": "2026-11-07",
      "winner": "Santander"
+    }
+   ],
+   "Malaga|Sevilla": [
+    {
+     "date": "2026-12-07",
+     "winner": "Sevilla"
     }
    ],
    "Malaga|Sociedad": [
@@ -9367,6 +9449,10 @@
     },
     {
      "date": "2026-03-20",
+     "winner": "Villarreal"
+    },
+    {
+     "date": "2026-12-05",
      "winner": "Villarreal"
     }
    ],
