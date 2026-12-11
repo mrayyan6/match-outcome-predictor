@@ -5920,7 +5920,7 @@
    "Celta|Sevilla": 0.625,
    "Celta|Sociedad": 0.3333,
    "Celta|Valencia": 0.4444,
-   "Celta|Vallecano": 0.2,
+   "Celta|Vallecano": 0.2222,
    "Celta|Villarreal": 0.3,
    "Elche|Alaves": 0.2,
    "Elche|Ath Bilbao": 0.1667,
@@ -6155,7 +6155,7 @@
    "Vallecano|Ath Madrid": 0.25,
    "Vallecano|Barcelona": 0.1111,
    "Vallecano|Betis": 0.3333,
-   "Vallecano|Celta": 0.4,
+   "Vallecano|Celta": 0.4444,
    "Vallecano|Elche": 0.3333,
    "Vallecano|Espanol": 0.375,
    "Vallecano|Getafe": 0.4,
@@ -8129,10 +8129,6 @@
     }
    ],
    "Celta|Vallecano": [
-    {
-     "date": "2023-12-11",
-     "winner": null
-    },
     {
      "date": "2024-03-31",
      "winner": null
