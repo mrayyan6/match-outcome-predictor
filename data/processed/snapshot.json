@@ -1129,7 +1129,7 @@
    "Crystal Palace|Ipswich": 0.5,
    "Crystal Palace|Leeds": 0.1667,
    "Crystal Palace|Liverpool": 0.3333,
-   "Crystal Palace|Man City": 0.1,
+   "Crystal Palace|Man City": 0.1111,
    "Crystal Palace|Man United": 0.4444,
    "Crystal Palace|Newcastle": 0.3333,
    "Crystal Palace|Nott'm Forest": 0.2222,
@@ -1169,7 +1169,7 @@
    "Fulham|Liverpool": 0.2222,
    "Fulham|Man City": 0.1111,
    "Fulham|Man United": 0.2222,
-   "Fulham|Newcastle": 0.4,
+   "Fulham|Newcastle": 0.4444,
    "Fulham|Nott'm Forest": 0.5,
    "Fulham|Sunderland": 0.5,
    "Fulham|Tottenham": 0.5556,
@@ -1256,7 +1256,7 @@
    "Man City|Brighton": 0.2222,
    "Man City|Chelsea": 0.4444,
    "Man City|Coventry": 0.5,
-   "Man City|Crystal Palace": 0.6,
+   "Man City|Crystal Palace": 0.6667,
    "Man City|Everton": 0.5556,
    "Man City|Fulham": 0.6667,
    "Man City|Hull": 0.3333,
@@ -1296,7 +1296,7 @@
    "Newcastle|Coventry": 0.25,
    "Newcastle|Crystal Palace": 0.4444,
    "Newcastle|Everton": 0.2222,
-   "Newcastle|Fulham": 0.4,
+   "Newcastle|Fulham": 0.3333,
    "Newcastle|Hull": 0.5,
    "Newcastle|Ipswich": 0.6667,
    "Newcastle|Leeds": 0.3333,
@@ -3615,10 +3615,6 @@
    ],
    "Crystal Palace|Man City": [
     {
-     "date": "2023-12-16",
-     "winner": null
-    },
-    {
      "date": "2024-04-06",
      "winner": "Man City"
     },
@@ -4088,10 +4084,6 @@
     }
    ],
    "Fulham|Newcastle": [
-    {
-     "date": "2023-12-16",
-     "winner": "Newcastle"
-    },
     {
      "date": "2024-04-06",
      "winner": "Newcastle"
@@ -5868,7 +5860,7 @@
    "Alaves|Vallecano": 0.2222,
    "Alaves|Villarreal": 0.3333,
    "Ath Bilbao|Alaves": 0.4444,
-   "Ath Bilbao|Ath Madrid": 0.4,
+   "Ath Bilbao|Ath Madrid": 0.3333,
    "Ath Bilbao|Barcelona": 0.1111,
    "Ath Bilbao|Betis": 0.375,
    "Ath Bilbao|Celta": 0.4444,
@@ -5887,7 +5879,7 @@
    "Ath Bilbao|Vallecano": 0.6667,
    "Ath Bilbao|Villarreal": 0.25,
    "Ath Madrid|Alaves": 0.4444,
-   "Ath Madrid|Ath Bilbao": 0.5,
+   "Ath Madrid|Ath Bilbao": 0.5556,
    "Ath Madrid|Barcelona": 0.2,
    "Ath Madrid|Betis": 0.4444,
    "Ath Madrid|Celta": 0.375,
@@ -5921,7 +5913,7 @@
    "Barcelona|Santander": 0.5,
    "Barcelona|Sevilla": 0.6667,
    "Barcelona|Sociedad": 0.5,
-   "Barcelona|Valencia": 0.6,
+   "Barcelona|Valencia": 0.6667,
    "Barcelona|Vallecano": 0.6667,
    "Barcelona|Villarreal": 0.5556,
    "Betis|Alaves": 0.25,
@@ -6014,7 +6006,7 @@
    "Getafe|Osasuna": 0.3333,
    "Getafe|Real Madrid": 0.25,
    "Getafe|Santander": 0.5,
-   "Getafe|Sevilla": 0.4,
+   "Getafe|Sevilla": 0.3333,
    "Getafe|Sociedad": 0.3333,
    "Getafe|Valencia": 0.1111,
    "Getafe|Vallecano": 0.1,
@@ -6141,7 +6133,7 @@
    "Sevilla|Celta": 0.25,
    "Sevilla|Elche": 0.1667,
    "Sevilla|Espanol": 0.375,
-   "Sevilla|Getafe": 0.4,
+   "Sevilla|Getafe": 0.4444,
    "Sevilla|La Coruna": 0.5,
    "Sevilla|Levante": 0.1667,
    "Sevilla|Malaga": 0.5,
@@ -6174,7 +6166,7 @@
    "Valencia|Alaves": 0.3333,
    "Valencia|Ath Bilbao": 0.4444,
    "Valencia|Ath Madrid": 0.1111,
-   "Valencia|Barcelona": 0.2,
+   "Valencia|Barcelona": 0.2222,
    "Valencia|Betis": 0.2222,
    "Valencia|Celta": 0.2222,
    "Valencia|Elche": 0.3333,
@@ -6633,10 +6625,6 @@
     }
    ],
    "Ath Bilbao|Ath Madrid": [
-    {
-     "date": "2023-12-16",
-     "winner": "Ath Bilbao"
-    },
     {
      "date": "2024-04-27",
      "winner": "Ath Madrid"
@@ -7597,10 +7585,6 @@
     }
    ],
    "Barcelona|Valencia": [
-    {
-     "date": "2023-12-16",
-     "winner": null
-    },
     {
      "date": "2024-04-29",
      "winner": "Barcelona"
@@ -8683,10 +8667,6 @@
     }
    ],
    "Getafe|Sevilla": [
-    {
-     "date": "2023-12-16",
-     "winner": "Getafe"
-    },
     {
      "date": "2024-03-30",
      "winner": "Sevilla"
