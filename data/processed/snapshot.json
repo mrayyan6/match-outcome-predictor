@@ -986,7 +986,7 @@
    "Arsenal|Aston Villa": 0.4444,
    "Arsenal|Bournemouth": 0.4444,
    "Arsenal|Brentford": 0.4444,
-   "Arsenal|Brighton": 0.5,
+   "Arsenal|Brighton": 0.4444,
    "Arsenal|Chelsea": 0.5556,
    "Arsenal|Coventry": 0.5,
    "Arsenal|Crystal Palace": 0.625,
@@ -1004,7 +1004,7 @@
    "Arsenal|Tottenham": 0.6667,
    "Aston Villa|Arsenal": 0.3333,
    "Aston Villa|Bournemouth": 0.5,
-   "Aston Villa|Brentford": 0.4,
+   "Aston Villa|Brentford": 0.3333,
    "Aston Villa|Brighton": 0.4444,
    "Aston Villa|Chelsea": 0.375,
    "Aston Villa|Coventry": 0.5,
@@ -1041,7 +1041,7 @@
    "Bournemouth|Sunderland": 0.3333,
    "Bournemouth|Tottenham": 0.5,
    "Brentford|Arsenal": 0.1111,
-   "Brentford|Aston Villa": 0.3,
+   "Brentford|Aston Villa": 0.3333,
    "Brentford|Bournemouth": 0.5556,
    "Brentford|Brighton": 0.2222,
    "Brentford|Chelsea": 0.2222,
@@ -1059,7 +1059,7 @@
    "Brentford|Nott'm Forest": 0.4444,
    "Brentford|Sunderland": 0.3333,
    "Brentford|Tottenham": 0.2222,
-   "Brighton|Arsenal": 0.2,
+   "Brighton|Arsenal": 0.2222,
    "Brighton|Aston Villa": 0.3333,
    "Brighton|Bournemouth": 0.3333,
    "Brighton|Brentford": 0.4444,
@@ -1244,7 +1244,7 @@
    "Liverpool|Ipswich": 0.6667,
    "Liverpool|Leeds": 0.1667,
    "Liverpool|Man City": 0.3333,
-   "Liverpool|Man United": 0.3,
+   "Liverpool|Man United": 0.3333,
    "Liverpool|Newcastle": 0.5556,
    "Liverpool|Nott'm Forest": 0.3333,
    "Liverpool|Sunderland": 0.5,
@@ -1281,7 +1281,7 @@
    "Man United|Hull": 0.25,
    "Man United|Ipswich": 0.5,
    "Man United|Leeds": 0.1667,
-   "Man United|Liverpool": 0.3,
+   "Man United|Liverpool": 0.3333,
    "Man United|Man City": 0.3333,
    "Man United|Newcastle": 0.3333,
    "Man United|Nott'm Forest": 0.25,
@@ -1444,10 +1444,6 @@
     }
    ],
    "Arsenal|Brighton": [
-    {
-     "date": "2023-12-17",
-     "winner": "Arsenal"
-    },
     {
      "date": "2024-04-06",
      "winner": "Arsenal"
@@ -1798,10 +1794,6 @@
     }
    ],
    "Aston Villa|Brentford": [
-    {
-     "date": "2023-12-17",
-     "winner": "Aston Villa"
-    },
     {
      "date": "2024-04-06",
      "winner": null
@@ -4423,10 +4415,6 @@
    ],
    "Liverpool|Man United": [
     {
-     "date": "2023-12-17",
-     "winner": null
-    },
-    {
      "date": "2024-04-07",
      "winner": null
     },
@@ -5931,7 +5919,7 @@
    "Betis|Real Madrid": 0.3333,
    "Betis|Santander": 0.25,
    "Betis|Sevilla": 0.3333,
-   "Betis|Sociedad": 0.4,
+   "Betis|Sociedad": 0.4444,
    "Betis|Valencia": 0.4444,
    "Betis|Vallecano": 0.1111,
    "Betis|Villarreal": 0.4444,
@@ -6105,7 +6093,7 @@
    "Real Madrid|Sociedad": 0.8,
    "Real Madrid|Valencia": 0.5556,
    "Real Madrid|Vallecano": 0.4444,
-   "Real Madrid|Villarreal": 0.7,
+   "Real Madrid|Villarreal": 0.6667,
    "Santander|Alaves": 0.5,
    "Santander|Ath Bilbao": 0.3333,
    "Santander|Ath Madrid": 0.3333,
@@ -6148,7 +6136,7 @@
    "Sociedad|Ath Bilbao": 0.2222,
    "Sociedad|Ath Madrid": 0.1111,
    "Sociedad|Barcelona": 0.375,
-   "Sociedad|Betis": 0.3,
+   "Sociedad|Betis": 0.3333,
    "Sociedad|Celta": 0.3333,
    "Sociedad|Elche": 0.5,
    "Sociedad|Espanol": 0.5,
@@ -6214,7 +6202,7 @@
    "Villarreal|Levante": 0.6667,
    "Villarreal|Malaga": 0.5,
    "Villarreal|Osasuna": 0.375,
-   "Villarreal|Real Madrid": 0.1,
+   "Villarreal|Real Madrid": 0.1111,
    "Villarreal|Santander": 0.25,
    "Villarreal|Sevilla": 0.625,
    "Villarreal|Sociedad": 0.5556,
@@ -7862,10 +7850,6 @@
    ],
    "Betis|Sociedad": [
     {
-     "date": "2023-12-17",
-     "winner": null
-    },
-    {
      "date": "2024-05-19",
      "winner": "Sociedad"
     },
@@ -9255,10 +9239,6 @@
     }
    ],
    "Real Madrid|Villarreal": [
-    {
-     "date": "2023-12-17",
-     "winner": "Real Madrid"
-    },
     {
      "date": "2024-05-19",
      "winner": null
