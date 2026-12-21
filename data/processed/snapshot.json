@@ -1065,7 +1065,7 @@
    "Brighton|Brentford": 0.4444,
    "Brighton|Chelsea": 0.4444,
    "Brighton|Coventry": 0.5,
-   "Brighton|Crystal Palace": 0.3,
+   "Brighton|Crystal Palace": 0.3333,
    "Brighton|Everton": 0.3333,
    "Brighton|Fulham": 0.25,
    "Brighton|Hull": 0.25,
@@ -1120,7 +1120,7 @@
    "Crystal Palace|Aston Villa": 0.4444,
    "Crystal Palace|Bournemouth": 0.125,
    "Crystal Palace|Brentford": 0.375,
-   "Crystal Palace|Brighton": 0.4,
+   "Crystal Palace|Brighton": 0.4444,
    "Crystal Palace|Chelsea": 0.1,
    "Crystal Palace|Coventry": 0.25,
    "Crystal Palace|Everton": 0.1111,
@@ -2870,10 +2870,6 @@
     }
    ],
    "Brighton|Crystal Palace": [
-    {
-     "date": "2023-12-21",
-     "winner": null
-    },
     {
      "date": "2024-02-03",
      "winner": "Brighton"
@@ -5840,7 +5836,7 @@
    "Alaves|Levante": 0.3333,
    "Alaves|Malaga": 0.25,
    "Alaves|Osasuna": 0.2222,
-   "Alaves|Real Madrid": 0.2,
+   "Alaves|Real Madrid": 0.2222,
    "Alaves|Santander": 0.25,
    "Alaves|Sevilla": 0.3333,
    "Alaves|Sociedad": 0.4444,
@@ -6075,7 +6071,7 @@
    "Osasuna|Valencia": 0.2222,
    "Osasuna|Vallecano": 0.3333,
    "Osasuna|Villarreal": 0.125,
-   "Real Madrid|Alaves": 0.7,
+   "Real Madrid|Alaves": 0.6667,
    "Real Madrid|Ath Bilbao": 0.5556,
    "Real Madrid|Ath Madrid": 0.2222,
    "Real Madrid|Barcelona": 0.4444,
@@ -6447,10 +6443,6 @@
     }
    ],
    "Alaves|Real Madrid": [
-    {
-     "date": "2023-12-21",
-     "winner": "Real Madrid"
-    },
     {
      "date": "2024-05-14",
      "winner": "Real Madrid"
